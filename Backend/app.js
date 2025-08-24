@@ -4,6 +4,8 @@ const express = require("express");
 const cors = require("cors");
 const app = express();
 app.use(cors());
+const connectToDb = require("./db/db");
+connectToDb();
 
 app.get("/", (req, res, next) => {
   res.send("hello world");
